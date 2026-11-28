@@ -1,5 +1,3299 @@
 [
  {
+  "id": "19c0567063",
+  "title": "Assistant Professor - Cancer Biology - Wake Forest University School of Medicine (WFUSM)",
+  "institution": "Wake Forest University School of Medicine",
+  "inst_types": [
+   "r2",
+   "med_school"
+  ],
+  "inst_type_label": "R2 · Has a medical school",
+  "carnegie": "R2: Doctoral – high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "Wake Forest University",
+  "inst_version": 2,
+  "location": {
+   "city": "Winston-Salem",
+   "region": "North Carolina",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 36.13361,
+   "lon": -80.27745,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179627815",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179627815"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health",
+   "plant"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "8ef681488e",
+  "title": "Assistant Professor",
+  "institution": "The University of British Columbia",
+  "inst_types": [
+   "doctoral",
+   "med_school"
+  ],
+  "inst_type_label": "Doctoral/professional · Has a medical school",
+  "carnegie": "Doctoral/professional university",
+  "control": "Private nonprofit",
+  "matched_institution": "University of the Incarnate Word",
+  "inst_version": 2,
+  "location": {
+   "city": "Vancouver, BC, Canada Starting at $150,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 29.46708,
+   "lon": -98.46583,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622345",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622345"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "7392f26357",
+  "title": "Assistant Professor, Biomedical Sciences",
+  "institution": "State University of New York College at Plattsburgh",
+  "inst_types": [
+   "r2"
+  ],
+  "inst_type_label": "R2",
+  "carnegie": "R2: Doctoral – high research activity",
+  "control": "Public",
+  "matched_institution": "Rutgers University-Camden",
+  "inst_version": 2,
+  "location": {
+   "city": "Plattsburgh, NY Starting at $62,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 39.94806,
+   "lon": -75.12224,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179618012",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179618012"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "0600579253",
+  "title": "Assistant/Associate/Professor of Mucosal Immunology",
+  "institution": "Penn State",
+  "inst_types": [
+   "unknown"
+  ],
+  "inst_type_label": "Type not identified",
+  "carnegie": "",
+  "control": "",
+  "matched_institution": "",
+  "inst_version": 2,
+  "location": {
+   "city": "University Park",
+   "region": "Pennsylvania",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 40.8129,
+   "lon": -77.87106,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179600234",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179600234"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate",
+   "full",
+   "open"
+  ],
+  "rank_label": "Open rank",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "82e4748df9",
+  "title": "Assistant or Associate Professor: Artificial Intelligence in Biomedical Science",
+  "institution": "University of North Texas System",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of North Texas",
+  "inst_version": 2,
+  "location": {
+   "city": "Denton, TX Compensation is competitive and commensurate with the…",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 33.21118,
+   "lon": -97.14842,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179597385",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179597385"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "computational"
+  ],
+  "methods": [
+   "bioinformatics"
+  ],
+  "method_basis": {
+   "bioinformatics": "suggested"
+  },
+  "omics_layers": [],
+  "method_evidence": {
+   "bioinformatics": "Assistant or Associate Professor: Artificial Intelligence in Biomedical Science"
+  },
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "33656c02d7",
+  "title": "Assistant, Associate or Full Professor (Ladder/In-Residence) Kagnoff Endowed Chair",
+  "institution": "University of California, San Diego",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-San Diego",
+  "inst_version": 2,
+  "location": {
+   "city": "San Diego, CA $97,500 - $400,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 32.87775,
+   "lon": -117.23587,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179593473",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179593473"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate",
+   "full",
+   "open"
+  ],
+  "rank_label": "Open rank",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "bf92a4d13a",
+  "title": "Assistant Professor of Nutrition - Nutritional Science",
+  "institution": "University of North Texas System",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of North Texas",
+  "inst_version": 2,
+  "location": {
+   "city": "Denton, TX Compensation is competitive and commensurate with the…",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 33.21118,
+   "lon": -97.14842,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179562105",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179562105"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "2defe9a014",
+  "title": "Assistant/Associate Professor of Chemical Oncology",
+  "institution": "University of North Texas System",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of North Texas",
+  "inst_version": 2,
+  "location": {
+   "city": "Denton, TX Compensation is competitive and commensurate with the…",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 33.21118,
+   "lon": -97.14842,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179554900",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179554900"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "0c491b8f8d",
+  "title": "Assistant/Associate Professor of Microbiology",
+  "institution": "University of North Texas System",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of North Texas",
+  "inst_version": 2,
+  "location": {
+   "city": "Denton",
+   "region": "Texas",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 33.21118,
+   "lon": -97.14842,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179550318",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179550318"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "5a007810d5",
+  "title": "Assistant Professor in Evolutionary Biology, School of Life Sciences [R0153361]",
+  "institution": "University of Nevada Las Vegas",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Nevada-Las Vegas",
+  "inst_version": 2,
+  "location": {
+   "city": "Las Vegas",
+   "region": "Nevada",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 36.10605,
+   "lon": -115.13846,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179542713",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179542713"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "a3a4308e3a",
+  "title": "Tenure Track: Assistant Professor - Artificial Intelligence in Soil and Crop Sciences",
+  "institution": "Texas A&M University",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "Texas A&M University-College Station",
+  "inst_version": 2,
+  "location": {
+   "city": "College Station",
+   "region": "Texas",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 30.61873,
+   "lon": -96.33647,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179539074",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179539074"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "soil",
+   "plant",
+   "computational"
+  ],
+  "methods": [
+   "bioinformatics"
+  ],
+  "method_basis": {
+   "bioinformatics": "suggested"
+  },
+  "omics_layers": [],
+  "method_evidence": {
+   "bioinformatics": "Tenure Track: Assistant Professor - Artificial Intelligence in Soil and Crop Sciences"
+  },
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "a62d842767",
+  "title": "Assistant, Associate, or Full Professor, Ludwig Princeton Branch",
+  "institution": "Princeton University",
+  "inst_types": [
+   "r1",
+   "ivy"
+  ],
+  "inst_type_label": "R1 · Ivy League",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "Princeton University",
+  "inst_version": 2,
+  "location": {
+   "city": "Princeton, NJ Assistant Professor: $134,000 $167,000; Associate…",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 40.34873,
+   "lon": -74.65936,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179536074",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179536074"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate",
+   "full",
+   "open"
+  ],
+  "rank_label": "Open rank",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "6bd2bf2ec8",
+  "title": "Assistant Professor In Seed Pathology",
+  "institution": "Iowa State University",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "Iowa State University",
+  "inst_version": 2,
+  "location": {
+   "city": "Ames",
+   "region": "Iowa",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 42.02621,
+   "lon": -93.6485,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179535577",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179535577"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "0a245ec3b3",
+  "title": "Associate or Full Professor (Ladder Rank) Immunology Faculty",
+  "institution": "University of California, San Diego",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-San Diego",
+  "inst_version": 2,
+  "location": {
+   "city": "San Diego, CA $115,500 - $319,800 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 32.87775,
+   "lon": -117.23587,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179529663",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179529663"
+   }
+  ],
+  "ranks": [
+   "associate",
+   "full"
+  ],
+  "rank_label": "Associate / Full",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "41d3d6b746",
+  "title": "Tenure-Track: Assistant Professor in Fungal Biology of Plant-Associated Systems",
+  "institution": "Texas A&M University",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "Texas A&M University-College Station",
+  "inst_version": 2,
+  "location": {
+   "city": "College Station",
+   "region": "Texas",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 30.61873,
+   "lon": -96.33647,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179525705",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179525705"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "plant"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "a2740918d8",
+  "title": "Tenure-Track: Assistant Professor of Biological Engineering",
+  "institution": "Texas A&M University",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "Texas A&M University-College Station",
+  "inst_version": 2,
+  "location": {
+   "city": "College Station",
+   "region": "Texas",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 30.61873,
+   "lon": -96.33647,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179524972",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179524972"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "20eb688ed5",
+  "title": "Academic Joint Departments-Open Rank-Microbiology (Cancer Research) - F2756P",
+  "institution": "University of Alabama at Birmingham",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Alabama at Birmingham",
+  "inst_version": 2,
+  "location": {
+   "city": "Birmingham",
+   "region": "Alabama",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 33.5057,
+   "lon": -86.79935,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179506785",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179506785"
+   }
+  ],
+  "ranks": [
+   "open"
+  ],
+  "rank_label": "Open rank",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "59d411fa97",
+  "title": "Assistant Professor of Nutritional Sciences and Food Innovation - 2187",
+  "institution": "Langston University",
+  "inst_types": [
+   "masters",
+   "hbcu",
+   "landgrant"
+  ],
+  "inst_type_label": "PUI – master's · HBCU · Land-grant",
+  "carnegie": "Master's college/university (smaller programs)",
+  "control": "Public",
+  "matched_institution": "Langston University",
+  "inst_version": 2,
+  "location": {
+   "city": "Langston, OK $74,000 - $77,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 35.94398,
+   "lon": -97.26032,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179505773",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179505773"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "2ce1ba5571",
+  "title": "Assistant Professor, Biological Sciences R-1848",
+  "institution": "Louisiana Tech University",
+  "inst_types": [
+   "r2"
+  ],
+  "inst_type_label": "R2",
+  "carnegie": "R2: Doctoral – high research activity",
+  "control": "Public",
+  "matched_institution": "Louisiana Tech University",
+  "inst_version": 2,
+  "location": {
+   "city": "Ruston",
+   "region": "Louisiana",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 32.5283,
+   "lon": -92.64996,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179497219",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179497219"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "c8389607ef",
+  "title": "Associate / Full Professor of Biological Sciences - Microbiome Research - George Lynn Cross Endowed Chair",
+  "institution": "University of Oklahoma",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Oklahoma-Norman Campus",
+  "inst_version": 2,
+  "location": {
+   "city": "Norman",
+   "region": "Oklahoma",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 35.20941,
+   "lon": -97.44421,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179495148",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179495148"
+   }
+  ],
+  "ranks": [
+   "associate",
+   "full"
+  ],
+  "rank_label": "Associate / Full",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "f2e821c841",
+  "title": "Assistant Professor - CRT",
+  "institution": "Emory University",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "Emory University",
+  "inst_version": 2,
+  "location": {
+   "city": "Atlanta",
+   "region": "Georgia",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 33.79018,
+   "lon": -84.32551,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179487281",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179487281"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "2cae52c413",
+  "title": "Associate or Full Professor (Ladder Rank/In-Residence) Urology Benign Translational Research Faculty",
+  "institution": "University of California, San Diego",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-San Diego",
+  "inst_version": 2,
+  "location": {
+   "city": "La Jolla, CA $150,000 - $250,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 32.87775,
+   "lon": -117.23587,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179471365",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179471365"
+   }
+  ],
+  "ranks": [
+   "associate",
+   "full"
+  ],
+  "rank_label": "Associate / Full",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "bc7a73c512",
+  "title": "Assistant, Associate, or Full Professor (HS Clinical, Clinical X) Urogynecology and Reconstructive Pelvic Surgery (URPS)",
+  "institution": "University of California, San Diego",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-San Diego",
+  "inst_version": 2,
+  "location": {
+   "city": "San Diego, CA $300,000 - $500,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 32.87775,
+   "lon": -117.23587,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179465448",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179465448"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate",
+   "full",
+   "open"
+  ],
+  "rank_label": "Open rank",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "41e81ff4cc",
+  "title": "Assistant/Associate Professor, Microbiology & Immunology (Tenure Track)",
+  "institution": "University of Nevada Reno",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Nevada-Reno",
+  "inst_version": 2,
+  "location": {
+   "city": "Reno",
+   "region": "Nevada",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 39.54364,
+   "lon": -119.81538,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179437793",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179437793"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "5e70772b8b",
+  "title": "Tenure-Track: Assistant Professor",
+  "institution": "Texas A&M University",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "Texas A&M University-College Station",
+  "inst_version": 2,
+  "location": {
+   "city": "College Station",
+   "region": "Texas",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 30.61873,
+   "lon": -96.33647,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179410197",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179410197"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179525704"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "9b02ff7cfd",
+  "title": "Assistant Professor - Division of Endocrinology, Metabolism, and Lipids",
+  "institution": "Emory University",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "Emory University",
+  "inst_version": 2,
+  "location": {
+   "city": "Atlanta, GA $60,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 33.79018,
+   "lon": -84.32551,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179352356",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179352356"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "b7a0bc5511",
+  "title": "Assistant or Associate Professor in Engineering Health",
+  "institution": "New York University",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "New York University",
+  "inst_version": 2,
+  "location": {
+   "city": "Brooklyn, NY $110,000 - $170,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 40.72945,
+   "lon": -73.99726,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179315101",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179315101"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "e0d8251498",
+  "title": "Heersink School of Medicine-Open Rank-Medicine (Infectious Disease) - F2711P",
+  "institution": "University of Alabama at Birmingham",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Alabama at Birmingham",
+  "inst_version": 2,
+  "location": {
+   "city": "Birmingham",
+   "region": "Alabama",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 33.5057,
+   "lon": -86.79935,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179269249",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179269249"
+   }
+  ],
+  "ranks": [
+   "open"
+  ],
+  "rank_label": "Open rank",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "human_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "6b942fe02b",
+  "title": "Endowed Chair - George Lynn Cross Chair in Microbiome-microbiome interactions",
+  "institution": "University of Oklahoma",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Oklahoma-Norman Campus",
+  "inst_version": 2,
+  "location": {
+   "city": "Norman",
+   "region": "Oklahoma",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 35.20941,
+   "lon": -97.44421,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179259164",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179259164"
+   }
+  ],
+  "ranks": [
+   "unspecified"
+  ],
+  "rank_label": "Rank not stated",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbiome"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "884fbaf1eb",
+  "title": "Environmental Engineering (Tenure-Track, Assistant Professor)",
+  "institution": "Central Michigan University",
+  "inst_types": [
+   "r2",
+   "med_school"
+  ],
+  "inst_type_label": "R2 · Has a medical school",
+  "carnegie": "R2: Doctoral – high research activity",
+  "control": "Public",
+  "matched_institution": "Central Michigan University",
+  "inst_version": 2,
+  "location": {
+   "city": "Mount Pleasant",
+   "region": "Michigan",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 43.5912,
+   "lon": -84.77525,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179556465",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179556465"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "environment"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "metagenomics"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "metagenomics"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "c57395ae63",
+  "title": "Environmental Studies: Assistant Professor in Applied Ecology",
+  "institution": "University of California Santa Cruz",
+  "inst_types": [
+   "r1",
+   "landgrant"
+  ],
+  "inst_type_label": "R1 · Land-grant",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-Santa Cruz",
+  "inst_version": 2,
+  "location": {
+   "city": "Santa Cruz, CA $98,000 - $120,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 36.99558,
+   "lon": -122.0588,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179625525",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179625525"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "71a0135207",
+  "title": "Environmental Studies: Assistant or Associate Professor of Restoration Ecology",
+  "institution": "University of California Santa Cruz",
+  "inst_types": [
+   "r1",
+   "landgrant"
+  ],
+  "inst_type_label": "R1 · Land-grant",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-Santa Cruz",
+  "inst_version": 2,
+  "location": {
+   "city": "Santa Cruz, CA $98,000 - $143,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 36.99558,
+   "lon": -122.0588,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179623976",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179623976"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "70272401e7",
+  "title": "Wellness Curriculum Lecturer Position in Biological Sciences",
+  "institution": "Georgia Institute of Technology",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "Georgia Institute of Technology-Main Campus",
+  "inst_version": 2,
+  "location": {
+   "city": "Atlanta",
+   "region": "Georgia",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 33.77242,
+   "lon": -84.39483,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179612180",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179612180"
+   }
+  ],
+  "ranks": [
+   "lecturer"
+  ],
+  "rank_label": "Lecturer / Reader",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "5ac540e26d",
+  "title": "Assistant Professor in Computational Genetics",
+  "institution": "Georgia Institute of Technology",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "Georgia Institute of Technology-Main Campus",
+  "inst_version": 2,
+  "location": {
+   "city": "Atlanta",
+   "region": "Georgia",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 33.77242,
+   "lon": -84.39483,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179611919",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179611919"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "computational"
+  ],
+  "methods": [
+   "bioinformatics"
+  ],
+  "method_basis": {
+   "bioinformatics": "suggested"
+  },
+  "omics_layers": [],
+  "method_evidence": {
+   "bioinformatics": "Assistant Professor in Computational Genetics"
+  },
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "01818feb91",
+  "title": "College of Arts and Sciences-Associate Professor/Professor-Tenured-Protective Life Endowed Chair in Healthy Aging Research-Department of Biology - F2967P",
+  "institution": "University of Alabama at Birmingham",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Alabama at Birmingham",
+  "inst_version": 2,
+  "location": {
+   "city": "Birmingham",
+   "region": "Alabama",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 33.5057,
+   "lon": -86.79935,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179605913",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179605913"
+   }
+  ],
+  "ranks": [
+   "associate",
+   "full"
+  ],
+  "rank_label": "Associate / Full",
+  "tenure": [
+   "tenured"
+  ],
+  "tenure_label": "Tenured",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "e4430ccc86",
+  "title": "Assistant Professor - Archaeal Biology",
+  "institution": "Cornell University",
+  "inst_types": [
+   "r1",
+   "ivy",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Ivy League · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "Cornell University",
+  "inst_version": 2,
+  "location": {
+   "city": "Ithaca, NY $90,000 - $135,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 42.4472,
+   "lon": -76.48308,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179595385",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179595385"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "e690ad7563",
+  "title": "Assistant Professor of Oklahoma Biological Survey and Biological Sciences- Vector Biology and One Health (Tenure-Track)",
+  "institution": "University of Oklahoma",
+  "inst_types": [
+   "r1"
+  ],
+  "inst_type_label": "R1",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Oklahoma-Norman Campus",
+  "inst_version": 2,
+  "location": {
+   "city": "Norman",
+   "region": "Oklahoma",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 35.20941,
+   "lon": -97.44421,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179561184",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179561184"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "animal_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "76d3627d25",
+  "title": "Assistant Professor - Dairy Foods Microbiology",
+  "institution": "Cornell University",
+  "inst_types": [
+   "r1",
+   "ivy",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Ivy League · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "Cornell University",
+  "inst_version": 2,
+  "location": {
+   "city": "Ithaca, NY $90,000 - $135,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 42.4472,
+   "lon": -76.48308,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179559273",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179559273"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "animal_health"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "0777eedac9",
+  "title": "Assistant/Associate Professor in Integrative Shellfish Biology",
+  "institution": "University of Texas at Austin",
+  "inst_types": [
+   "r1",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "The University of Texas at Austin",
+  "inst_version": 2,
+  "location": {
+   "city": "Austin",
+   "region": "Texas",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 30.28282,
+   "lon": -97.73827,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179547644",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179547644"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "aquaculture"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
+  "id": "a6094944c8",
+  "title": "Assistant/Associate Professor- Microbiology",
+  "institution": "University of Illinois at Urbana-Champaign",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of Illinois Urbana-Champaign",
+  "inst_version": 2,
+  "location": {
+   "city": "Urbana, IL $90,000 - $95,000 per year",
+   "region": "",
+   "country_code": null,
+   "country": "",
+   "world_region": "Other",
+   "lat": 40.10472,
+   "lon": -88.22911,
+   "precision": "institution"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179526174",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179526174"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbial ecology"
+  ],
+  "date_posted": "2026-11-28",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "details_unavailable": "HigherEdJobs doesn't allow this tracker to open its job pages",
+  "search_terms": [
+   "microbial ecology"
+  ],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
   "id": "da80ac3efe",
   "title": "Tenure-Track Faculty Opportunities, Department of Translational Neuroscience",
   "institution": "University of Texas Medical Branch",
@@ -63,7 +3357,7 @@
   ],
   "date_posted": "2026-11-25",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -144,7 +3438,7 @@
   ],
   "date_posted": "2026-11-25",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -200,6 +3494,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38069958/assistant-professor-postharvest-physiology-and-technology-of-fruit-tenure-track/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179621636"
    }
   ],
   "ranks": [
@@ -235,7 +3534,7 @@
   ],
   "date_posted": "2026-11-23",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": "2027-01-20",
   "review_text": "Applications received by January 20, 2027, will be given full consideration.",
@@ -293,6 +3592,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38069034/assistant-professor-az-pharmacology/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622566"
    }
   ],
   "ranks": [
@@ -318,7 +3622,7 @@
   ],
   "date_posted": "2026-11-20",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-27",
   "review_date": null,
   "review_text": "",
@@ -373,6 +3677,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38069075/chair-and-professor-department-of-biological-sciences/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179622312"
    }
   ],
   "ranks": [
@@ -404,7 +3713,7 @@
   ],
   "date_posted": "2026-11-19",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-27",
   "review_date": "2027-01-15",
   "review_text": "Initial review of application materials will begin January 15,",
@@ -480,7 +3789,7 @@
   ],
   "date_posted": "2026-11-18",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -557,7 +3866,7 @@
   ],
   "date_posted": "2026-11-19",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -651,7 +3960,7 @@
   ],
   "date_posted": "2026-11-17",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -733,7 +4042,7 @@
   ],
   "date_posted": "2026-11-17",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": null,
   "review_text": "",
@@ -824,7 +4133,7 @@
   ],
   "date_posted": "2026-11-17",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": null,
   "review_text": "",
@@ -917,7 +4226,7 @@
   ],
   "date_posted": "2026-11-13",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": "2027-01-06",
   "review_text": "Review of applications will begin on January 6th 2027.",
@@ -971,6 +4280,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38066188/physician-scientist-microbiome-mucosal-immunology-gastroenterologist/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179158888"
    }
   ],
   "ranks": [
@@ -1008,7 +4322,7 @@
   ],
   "date_posted": "2026-11-16",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": null,
   "review_text": "",
@@ -1062,6 +4376,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38066298/assistant-professor-associate-professor-or-professor-doq-/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179270642"
    }
   ],
   "ranks": [
@@ -1088,7 +4407,7 @@
   ],
   "date_posted": "2026-11-16",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": null,
   "review_text": "",
@@ -1142,6 +4461,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38066211/epidemiology-faculty-in-infectious-disease-dynamics/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=178964384"
    }
   ],
   "ranks": [
@@ -1175,7 +4499,7 @@
   ],
   "date_posted": "2026-11-16",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": null,
   "review_text": "",
@@ -1229,6 +4553,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38066311/triad-director-associate-professor-or-full-professor/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=178867067"
    }
   ],
   "ranks": [
@@ -1268,7 +4597,7 @@
   ],
   "date_posted": "2026-11-16",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": null,
   "review_text": "",
@@ -1376,7 +4705,7 @@
   ],
   "date_posted": "2026-11-15",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-24",
   "review_date": "2027-01-15",
   "review_text": "Initial consideration will be given to applications received by January 15th, 2027.",
@@ -1466,8 +4795,8 @@
   ],
   "date_posted": "2026-11-14",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-27",
-  "last_checked": "2026-11-21",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-28",
   "review_date": "2026-12-10",
   "review_text": "Closing Date: Application review begins December 10, 2026",
   "deadline": null,
@@ -1562,7 +4891,7 @@
   ],
   "date_posted": "2026-11-13",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-27",
   "review_date": null,
   "review_text": "",
@@ -1619,6 +4948,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38064317/assistant-professor-tenure-track/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179553099"
    }
   ],
   "ranks": [
@@ -1649,7 +4983,7 @@
   ],
   "date_posted": "2026-11-10",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-10-19",
   "review_text": "Review of applications will begin on October 19,",
@@ -1728,7 +5062,7 @@
   ],
   "date_posted": "2026-11-11",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -1809,7 +5143,7 @@
   ],
   "date_posted": "2026-11-06",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -1863,6 +5197,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38063460/mid-career-faculty-biostatistics/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179486760"
    }
   ],
   "ranks": [
@@ -1882,7 +5221,7 @@
   ],
   "date_posted": "2026-11-10",
   "first_seen": "2026-11-10",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -1972,7 +5311,7 @@
   ],
   "date_posted": "2026-11-10",
   "first_seen": "2026-11-10",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -2030,6 +5369,11 @@
     "id": "sciencecareers",
     "name": "Science Careers (AAAS)",
     "url": "https://jobs.sciencecareers.org/job/681187/assistant-professor-neuroscience-gut-brain-axis-t-te-/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179601992"
    }
   ],
   "ranks": [
@@ -2050,7 +5394,7 @@
   ],
   "date_posted": "2026-11-09",
   "first_seen": "2026-11-09",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-12-01",
   "review_text": "Review of applications will begin on December 1, 2026, and will continue until January 3, 2027, for an anticipated start date of August 16, 2027.",
@@ -2151,7 +5495,7 @@
   ],
   "date_posted": "2026-11-09",
   "first_seen": "2026-11-09",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2027-01-08",
   "review_text": "Application review will begin January 8, 2027, and will continue",
@@ -2227,7 +5571,7 @@
   ],
   "date_posted": "2026-11-06",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -2320,7 +5664,7 @@
   ],
   "date_posted": "2026-11-06",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -2405,7 +5749,7 @@
   ],
   "date_posted": "2026-10-27",
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -2478,7 +5822,7 @@
   ],
   "date_posted": "2026-09-24",
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -2551,7 +5895,7 @@
   ],
   "date_posted": "2026-04-13",
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -2640,7 +5984,7 @@
   ],
   "date_posted": "2026-09-28",
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -2719,7 +6063,7 @@
   ],
   "date_posted": "2026-09-01",
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -2802,7 +6146,7 @@
   ],
   "date_posted": "2026-11-03",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -2891,7 +6235,7 @@
   ],
   "date_posted": "2026-10-30",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -2981,7 +6325,7 @@
   ],
   "date_posted": "2026-10-23",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -3080,7 +6424,7 @@
   ],
   "date_posted": "2026-11-03",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-12-14",
   "review_text": "Application procedure: To ensure full consideration, application materials must be received by December 14, 2026.",
@@ -3170,7 +6514,7 @@
   ],
   "date_posted": "2026-10-29",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-15",
   "review_text": "Review of applications will begin by November 15, 2026, and continue until positions are filled.",
@@ -3237,6 +6581,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38057635/assistant-teaching-professor-of-biology/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179601538"
    }
   ],
   "ranks": [
@@ -3257,7 +6606,7 @@
   ],
   "date_posted": "2026-10-28",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -3346,7 +6695,7 @@
   ],
   "date_posted": "2026-10-29",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-15",
   "review_text": "Review of applications will begin by November 15, 2026, and continue until positions are filled.",
@@ -3383,6 +6732,79 @@
    "bioinformatics": "This position builds on Purdue’s established leadership in artificial intelligence, computational biology, and neuroscience; world-leading expertise in quantitative imaging and image-based profiling, including the Cells to Cures Engine; an…",
    "multi_omics": "This position builds on Purdue’s established leadership in artificial intelligence, computational biology, and neuroscience; world-leading expertise in quantitative imaging and image-based profiling, including the Cells to Cures Engine; an…"
   },
+  "methods_version": 2
+ },
+ {
+  "id": "4c85d0d1b6",
+  "title": "Assistant Professor-Microbiome and Symbiosis Studies",
+  "institution": "University of Maryland Center for Environmental Science (UMCES)",
+  "inst_types": [
+   "unknown"
+  ],
+  "inst_type_label": "Type not identified",
+  "carnegie": "",
+  "control": "",
+  "matched_institution": "",
+  "inst_version": 2,
+  "location": {
+   "city": "Cambridge",
+   "region": "Maryland",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 38.57005,
+   "lon": -76.07727,
+   "precision": "city"
+  },
+  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179601266",
+  "sources": [
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179601266"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "unspecified"
+  ],
+  "tenure_label": "Tenure not stated",
+  "domains": [
+   "fundamental"
+  ],
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-10-28",
+  "first_seen": "2026-10-29",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-10-29",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": null,
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "",
+  "salary": "",
+  "board_job_type": "",
+  "summary": "",
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": "",
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
   "methods_version": 2
  },
  {
@@ -3496,6 +6918,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38056898/assistant-professor/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179539706"
    }
   ],
   "ranks": [
@@ -3515,7 +6942,7 @@
   ],
   "date_posted": "2026-10-27",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -3656,6 +7083,11 @@
     "id": "sciencecareers",
     "name": "Science Careers (AAAS)",
     "url": "https://jobs.sciencecareers.org/job/680081/microbiology-and-immunology-hci-asst-assoc-professor-rank-dependent-on-qualifications/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179545333"
    }
   ],
   "ranks": [
@@ -3680,7 +7112,7 @@
   ],
   "date_posted": "2026-09-09",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -3756,6 +7188,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38049390/assistant-professor-chemistry-for-sustainable-healthy-foods-tenure-track/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179576096"
    }
   ],
   "ranks": [
@@ -3778,7 +7215,7 @@
   ],
   "date_posted": "2026-10-08",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-10-25",
   "review_text": "Applications received by October 25, 2026 will be given full consideration.",
@@ -3868,7 +7305,7 @@
   ],
   "date_posted": "2026-09-11",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-16",
   "review_text": "Applications submitted by November 16, 2026, will be given priority consideration and the review will continue until the position is filled.",
@@ -3943,7 +7380,7 @@
   ],
   "date_posted": "2026-10-20",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-26",
   "review_date": null,
   "review_text": "",
@@ -4031,7 +7468,7 @@
   ],
   "date_posted": "2026-09-04",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-01",
   "review_text": "To ensure full consideration, applications should be received by November 1, 2026.",
@@ -4121,7 +7558,7 @@
   ],
   "date_posted": "2026-10-22",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-12-01",
   "review_text": "To ensure full consideration, please apply by December 1, 2026.",
@@ -4220,7 +7657,7 @@
   ],
   "date_posted": "2026-10-21",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -4284,6 +7721,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/298919/hku-professoriate-recruitment-dentistry-/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=177351009"
    }
   ],
   "ranks": [
@@ -4303,7 +7745,7 @@
   ],
   "date_posted": "2020-11-06",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -4384,7 +7826,7 @@
   ],
   "date_posted": "2026-08-20",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -4460,7 +7902,7 @@
   ],
   "date_posted": "2026-09-18",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -4556,6 +7998,16 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38067705/associate-or-full-professor-ce-and-or-tenure-track-division-of-gi-hepatology-and-nutrition/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179619540"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179165050"
    }
   ],
   "ranks": [
@@ -4574,7 +8026,7 @@
   ],
   "date_posted": "2026-09-11",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -4629,6 +8081,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38048490/gastroenterology-physician-scientist/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179525681"
    }
   ],
   "ranks": [
@@ -4648,7 +8105,7 @@
   ],
   "date_posted": "2026-10-06",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -4735,7 +8192,7 @@
   ],
   "date_posted": "2024-08-06",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -4791,6 +8248,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/37965897/assistant-or-associate-professor-in-sensory-science/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179397612"
    }
   ],
   "ranks": [
@@ -4814,7 +8276,7 @@
   ],
   "date_posted": "2026-03-20",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-04-15",
   "review_text": "Screening will begin April 15, 2026, but applications will be",
@@ -4882,6 +8344,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38033458/assistant-professor-of-biology-2-positions/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179547209"
    }
   ],
   "ranks": [
@@ -4901,7 +8368,7 @@
   ],
   "date_posted": "2026-09-03",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-10-01",
   "review_text": "Review of applications will begin on October 1, 2026 and continue",
@@ -4967,6 +8434,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38054630/assistant-associate-full-professor-gi-division-luminal-ibd/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179593657"
    }
   ],
   "ranks": [
@@ -4989,7 +8461,7 @@
   ],
   "date_posted": "2026-10-20",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -5071,7 +8543,7 @@
   ],
   "date_posted": "2026-10-14",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -5140,6 +8612,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38006687/assistant-professor-tenure-track-/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179483476"
    }
   ],
   "ranks": [
@@ -5159,7 +8636,7 @@
   ],
   "date_posted": "2026-06-25",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-10-15",
   "review_text": "The deadline for assuring full consideration is October 15, 2026;",
@@ -5253,7 +8730,7 @@
   ],
   "date_posted": "2026-10-09",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-12-02",
   "review_text": "Applications received by December 2, 2026, will receive full consideration and review will continue until the position is filled.",
@@ -5322,6 +8799,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38007251/assistant-associate-or-full-professor-tenured-or-tenure-track-/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179483825"
    }
   ],
   "ranks": [
@@ -5345,7 +8827,7 @@
   ],
   "date_posted": "2026-06-26",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-10-01",
   "review_text": "The deadline for assuring full consideration is October 1st, 2026;",
@@ -5429,7 +8911,7 @@
   ],
   "date_posted": "2026-10-06",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-10-19",
   "review_text": "Review of applications will begin Oct. 19.",
@@ -5500,6 +8982,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38067606/assistant-professor-tenure-track-infectious-diseases/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179124040"
    }
   ],
   "ranks": [
@@ -5519,7 +9006,7 @@
   ],
   "date_posted": "2026-09-11",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -5578,6 +9065,11 @@
     "id": "insidehighered",
     "name": "Inside Higher Ed Careers",
     "url": "https://careers.insidehighered.com/job/3563339/assistant-professor-biomedical-sciences/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179590079"
    }
   ],
   "ranks": [
@@ -5598,7 +9090,7 @@
   ],
   "date_posted": "2026-10-15",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-13",
   "review_text": "Screening of applications begins November 13, 2026 and continues",
@@ -5686,7 +9178,7 @@
   ],
   "date_posted": "2026-07-09",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -5758,6 +9250,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/38019319/assistant-professor-nutritional-physiology-and-metabolism/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179510963"
    }
   ],
   "ranks": [
@@ -5778,7 +9275,7 @@
   ],
   "date_posted": "2026-07-27",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2027-01-06",
   "review_text": "Review of applications will begin on January 6, 2027, and continue",
@@ -5855,7 +9352,7 @@
   ],
   "date_posted": "2026-03-13",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-04-01",
   "review_text": "Review of applications will begin 04/01/2026 and will continue",
@@ -5947,7 +9444,7 @@
   ],
   "date_posted": "2026-10-07",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-06",
   "review_text": "Review of applications will begin on November 6, 2026 and continue until positions are filled.",
@@ -6038,7 +9535,7 @@
   ],
   "date_posted": "2026-10-20",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-13",
   "review_text": "Screening will begin November 13, 2026 and conclude when the position is filled.",
@@ -6126,7 +9623,7 @@
   ],
   "date_posted": "2026-10-06",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-05",
   "review_text": "Review of applications will begin on November 5, 2026 and continue until positions are filled.",
@@ -6189,6 +9686,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/37971270/samuels-endowed-chair-in-animal-nutrition/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179407616"
    }
   ],
   "ranks": [
@@ -6209,7 +9711,7 @@
   ],
   "date_posted": "2026-04-02",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-05-31",
   "review_text": "Review of applications will begin May 31, 2026, and continue until",
@@ -6270,6 +9772,11 @@
     "id": "chronicle",
     "name": "The Chronicle of Higher Education Jobs",
     "url": "https://jobs.chronicle.com/job/298915/hku-professoriate-recruitment-science-/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=177351004"
    }
   ],
   "ranks": [
@@ -6290,7 +9797,7 @@
   ],
   "date_posted": "2020-11-06",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -6378,7 +9885,7 @@
   ],
   "date_posted": "2026-10-19",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -6474,7 +9981,7 @@
   ],
   "date_posted": "2026-10-22",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -6560,7 +10067,7 @@
   ],
   "date_posted": "2026-09-23",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -6645,7 +10152,7 @@
   ],
   "date_posted": "2026-09-30",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-25",
   "review_text": "Applications received by November 25, 2026, will be given full consideration.",
@@ -6723,7 +10230,7 @@
   ],
   "date_posted": "2024-03-24",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -6802,7 +10309,7 @@
   ],
   "date_posted": "2026-06-13",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -6878,7 +10385,7 @@
   ],
   "date_posted": "2026-09-04",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-09-15",
   "review_text": "Review of applications will begin September 15, 2026, and continue until the position is filled.",
@@ -6943,6 +10450,11 @@
     "id": "insidehighered",
     "name": "Inside Higher Ed Careers",
     "url": "https://careers.insidehighered.com/job/3542481/assistant-professor-of-microbiology-and-immunology/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179532132"
    }
   ],
   "ranks": [
@@ -6963,7 +10475,7 @@
   ],
   "date_posted": "2026-08-20",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-11-02",
   "review_text": "Applications will be reviewed beginning November 2nd, 2026, and accepted until the position is filled.",
@@ -7046,7 +10558,7 @@
   ],
   "date_posted": "2026-09-04",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-10-15",
   "review_text": "Review of candidates will begin 10/15/2026 and will continue until filled.",
@@ -7101,6 +10613,11 @@
     "id": "insidehighered",
     "name": "Inside Higher Ed Careers",
     "url": "https://careers.insidehighered.com/job/3014549/physician-scientist-or-scientist-faculty-scholars-center-for-pediatric-ibd-and-celiac-disease/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179382398"
    }
   ],
   "ranks": [
@@ -7122,7 +10639,7 @@
   ],
   "date_posted": "2023-10-28",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -7203,7 +10720,7 @@
   ],
   "date_posted": "2026-03-19",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -7279,7 +10796,7 @@
   ],
   "date_posted": "2026-05-15",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -7370,7 +10887,7 @@
   ],
   "date_posted": "2026-10-21",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2026-12-01",
   "review_text": "Review of applications begin December 1st 2026.",
@@ -7457,7 +10974,7 @@
   ],
   "date_posted": "2026-02-26",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -7541,7 +11058,7 @@
   ],
   "date_posted": "2024-05-27",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": null,
   "review_text": "",
@@ -7597,6 +11114,11 @@
     "id": "insidehighered",
     "name": "Inside Higher Ed Careers",
     "url": "https://careers.insidehighered.com/job/3401799/assistant-professor-microbial-drivers-of-chronic-disease-department-of-microbiology-fall-2026/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179243839"
    }
   ],
   "ranks": [
@@ -7617,7 +11139,7 @@
   ],
   "date_posted": "2025-09-17",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-25",
   "review_date": "2025-11-21",
   "review_text": "Review of applications will begin on November 21, 2025 and will continue until the position is filled.",
@@ -7652,6 +11174,270 @@
   "method_evidence": {
    "bioinformatics": "Faculty have access to multiple core facilities on campus including animal facility, genomics core, imaging core, mass-spectrometry core, flow cytometers and cell sorters (https://research.utk.edu/oried/core-facilities/)."
   },
+  "methods_version": 2
+ },
+ {
+  "id": "40181407e4",
+  "title": "Assistant Professor of Food Microbiology",
+  "institution": "University of California, Davis",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-Davis",
+  "location": {
+   "city": "Davis",
+   "region": "California",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 38.53967,
+   "lon": -121.74957,
+   "precision": "institution"
+  },
+  "url": "https://jobs.sciencecareers.org/job/680706/assistant-professor-of-food-microbiology/",
+  "sources": [
+   {
+    "id": "sciencecareers",
+    "name": "Science Careers (AAAS)",
+    "url": "https://jobs.sciencecareers.org/job/680706/assistant-professor-of-food-microbiology/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179566390"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "agriculture",
+   "food",
+   "computational"
+  ],
+  "microbiome_terms": [
+   "metagenomic",
+   "microbial communities"
+  ],
+  "date_posted": "2026-10-13",
+  "first_seen": "2026-10-22",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-11-11",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": "2026-11-12",
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "Full-Time",
+  "salary": "See job description.",
+  "board_job_type": "Faculty",
+  "summary": "Assistant Professor of Food Microbiology Position Overview: The salary range for this position is $106,800 - $130,700 (annual). \"Off-scale salaries\" and other components of pay, i.e., a salary that is higher than the published system-wide salary at the designated rank and step, are offered when necessary to meet competitive conditions, qualifications, and experience. The Department of Food Science and Technology in…",
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": "",
+  "inst_version": 2,
+  "language": "en",
+  "methods": [
+   "bioinformatics",
+   "multi_omics"
+  ],
+  "method_basis": {
+   "bioinformatics": "stated",
+   "multi_omics": "suggested"
+  },
+  "omics_layers": [
+   "metagenomics",
+   "genomics"
+  ],
+  "method_evidence": {
+   "bioinformatics": "Approaches may span molecular genetics, functional genomics, pangenomics, experimental microbiology, and ecological analysis, along with computational biology, data science, and artificial intelligence (AI) /machine learning (ML) methods w…",
+   "multi_omics": "Mentions metagenomics, genomics"
+  },
+  "methods_version": 2
+ },
+ {
+  "id": "f77e9b488a",
+  "title": "Assistant Professor of Plant Pathology",
+  "institution": "University of California, Davis",
+  "inst_types": [
+   "r1",
+   "landgrant",
+   "med_school"
+  ],
+  "inst_type_label": "R1 · Land-grant · Has a medical school",
+  "carnegie": "R1: Doctoral – very high research activity",
+  "control": "Public",
+  "matched_institution": "University of California-Davis",
+  "location": {
+   "city": "Davis",
+   "region": "California",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 38.53967,
+   "lon": -121.74957,
+   "precision": "institution"
+  },
+  "url": "https://jobs.sciencecareers.org/job/680459/assistant-professor-of-plant-pathology/",
+  "sources": [
+   {
+    "id": "sciencecareers",
+    "name": "Science Careers (AAAS)",
+    "url": "https://jobs.sciencecareers.org/job/680459/assistant-professor-of-plant-pathology/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179564863"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "human_health",
+   "animal_health",
+   "plant",
+   "agriculture",
+   "environment"
+  ],
+  "microbiome_terms": [
+   "host-microbiome",
+   "microbial communities",
+   "microbial ecology",
+   "microbiomes"
+  ],
+  "date_posted": "2026-09-30",
+  "first_seen": "2026-10-22",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-10-29",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": "2026-10-30",
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "Full-Time",
+  "salary": "See job description.",
+  "board_job_type": "Faculty",
+  "summary": "Assistant Professor of Plant Pathology Position Overview: The salary range for this position is $106,800 - $130,700 (annual). \"Off-scale salaries\" and other components of pay, i.e., a salary that is higher than the published system-wide salary at the designated rank and step, are offered when necessary to meet competitive conditions, qualifications, and experience. The Department of Plant Pathology in the College of…",
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": "",
+  "inst_version": 2,
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
+  "methods_version": 2
+ },
+ {
+  "id": "880b8680b7",
+  "title": "Assistant or Associate Professor of Anthropology",
+  "institution": "University of Alaska Anchorage",
+  "inst_types": [
+   "masters"
+  ],
+  "inst_type_label": "PUI – master's",
+  "carnegie": "Master's college/university (larger programs)",
+  "control": "Public",
+  "matched_institution": "University of Alaska Anchorage",
+  "location": {
+   "city": "Anchorage",
+   "region": "Alaska",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 61.19016,
+   "lon": -149.82619,
+   "precision": "institution"
+  },
+  "url": "https://jobs.chronicle.com/job/38029759/assistant-or-associate-professor-of-anthropology-/",
+  "sources": [
+   {
+    "id": "chronicle",
+    "name": "The Chronicle of Higher Education Jobs",
+    "url": "https://jobs.chronicle.com/job/38029759/assistant-or-associate-professor-of-anthropology-/"
+   },
+   {
+    "id": "higheredjobs",
+    "name": "HigherEdJobs",
+    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179537519"
+   }
+  ],
+  "ranks": [
+   "assistant",
+   "associate"
+  ],
+  "rank_label": "Assistant / Associate",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "human_health",
+   "ocean",
+   "computational"
+  ],
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-08-25",
+  "first_seen": "2026-10-22",
+  "last_seen": "2026-11-28",
+  "last_checked": "2026-10-22",
+  "review_date": "2026-09-24",
+  "review_text": "Application review will begin on September 24, 2026.",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": "2026-10-25",
+  "until_filled": false,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "Full-Time",
+  "salary": "UNAC Grade 30, Assistant $66,462 -$77,099, Associate $73,458 - $88,867",
+  "board_job_type": "",
+  "summary": "The Department of Anthropology and Geography at the University of Alaska Anchorage (UAA) invites applications for an Assistant or Associate Professor of Anthropology with a specialty in Biological Anthropology. The faculty member hired for this position will teach lower-division undergraduate courses in anthropology and biological anthropology, as well as upper-division and graduate courses aligned with their…",
+  "status": "open",
+  "closed_reason": null,
+  "priority": "low",
+  "priority_reason": "Review began Sep 24, 2026 — application may be too late",
+  "inst_version": 2,
+  "methods": [],
+  "method_basis": {},
+  "omics_layers": [],
+  "method_evidence": {},
   "methods_version": 2
  },
  {
@@ -7780,7 +11566,7 @@
   ],
   "date_posted": "2026-10-30",
   "first_seen": "2026-10-31",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-07",
   "review_date": null,
   "review_text": "",
@@ -7802,79 +11588,6 @@
   "priority": "soon",
   "priority_reason": "Deadline Sep 20, 2026",
   "language": "en",
-  "methods": [],
-  "method_basis": {},
-  "omics_layers": [],
-  "method_evidence": {},
-  "methods_version": 2
- },
- {
-  "id": "4c85d0d1b6",
-  "title": "Assistant Professor-Microbiome and Symbiosis Studies",
-  "institution": "University of Maryland Center for Environmental Science (UMCES)",
-  "inst_types": [
-   "unknown"
-  ],
-  "inst_type_label": "Type not identified",
-  "carnegie": "",
-  "control": "",
-  "matched_institution": "",
-  "inst_version": 2,
-  "location": {
-   "city": "Cambridge",
-   "region": "Maryland",
-   "country_code": "US",
-   "country": "United States",
-   "world_region": "North America",
-   "lat": 38.57005,
-   "lon": -76.07727,
-   "precision": "city"
-  },
-  "url": "https://www.higheredjobs.com/details.cfm?JobCode=179601266",
-  "sources": [
-   {
-    "id": "higheredjobs",
-    "name": "HigherEdJobs",
-    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179601266"
-   }
-  ],
-  "ranks": [
-   "assistant"
-  ],
-  "rank_label": "Assistant",
-  "tenure": [
-   "unspecified"
-  ],
-  "tenure_label": "Tenure not stated",
-  "domains": [
-   "fundamental"
-  ],
-  "microbiome_terms": [
-   "microbiome"
-  ],
-  "date_posted": "2026-10-28",
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-11-07",
-  "last_checked": "2026-10-29",
-  "review_date": null,
-  "review_text": "",
-  "deadline": null,
-  "deadline_text": "",
-  "listing_expires": null,
-  "until_filled": false,
-  "effort": {},
-  "effort_label": "",
-  "effort_text": "",
-  "effort_focus": "unstated",
-  "teaching_load": "",
-  "employment": "",
-  "salary": "",
-  "board_job_type": "",
-  "summary": "",
-  "status": "closed",
-  "closed_reason": "not seen recently",
-  "priority": "normal",
-  "priority_reason": "",
   "methods": [],
   "method_basis": {},
   "omics_layers": [],
@@ -8164,7 +11877,7 @@
   ],
   "date_posted": "2026-10-23",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-18",
   "review_date": null,
   "review_text": "",
@@ -8718,97 +12431,6 @@
   "methods_version": 2
  },
  {
-  "id": "40181407e4",
-  "title": "Assistant Professor of Food Microbiology",
-  "institution": "University of California, Davis",
-  "inst_types": [
-   "r1",
-   "landgrant",
-   "med_school"
-  ],
-  "inst_type_label": "R1 · Land-grant · Has a medical school",
-  "carnegie": "R1: Doctoral – very high research activity",
-  "control": "Public",
-  "matched_institution": "University of California-Davis",
-  "location": {
-   "city": "Davis",
-   "region": "California",
-   "country_code": "US",
-   "country": "United States",
-   "world_region": "North America",
-   "lat": 38.53967,
-   "lon": -121.74957,
-   "precision": "institution"
-  },
-  "url": "https://jobs.sciencecareers.org/job/680706/assistant-professor-of-food-microbiology/",
-  "sources": [
-   {
-    "id": "sciencecareers",
-    "name": "Science Careers (AAAS)",
-    "url": "https://jobs.sciencecareers.org/job/680706/assistant-professor-of-food-microbiology/"
-   }
-  ],
-  "ranks": [
-   "assistant"
-  ],
-  "rank_label": "Assistant",
-  "tenure": [
-   "tenure-track"
-  ],
-  "tenure_label": "Tenure-track",
-  "domains": [
-   "agriculture",
-   "food",
-   "computational"
-  ],
-  "microbiome_terms": [
-   "metagenomic",
-   "microbial communities"
-  ],
-  "date_posted": "2026-10-13",
-  "first_seen": "2026-10-22",
-  "last_seen": "2026-11-11",
-  "last_checked": "2026-11-11",
-  "review_date": null,
-  "review_text": "",
-  "deadline": null,
-  "deadline_text": "",
-  "listing_expires": "2026-11-12",
-  "until_filled": false,
-  "effort": {},
-  "effort_label": "",
-  "effort_text": "",
-  "effort_focus": "unstated",
-  "teaching_load": "",
-  "employment": "Full-Time",
-  "salary": "See job description.",
-  "board_job_type": "Faculty",
-  "summary": "Assistant Professor of Food Microbiology Position Overview: The salary range for this position is $106,800 - $130,700 (annual). \"Off-scale salaries\" and other components of pay, i.e., a salary that is higher than the published system-wide salary at the designated rank and step, are offered when necessary to meet competitive conditions, qualifications, and experience. The Department of Food Science and Technology in…",
-  "status": "closed",
-  "closed_reason": "not seen recently",
-  "priority": "normal",
-  "priority_reason": "",
-  "inst_version": 2,
-  "language": "en",
-  "methods": [
-   "bioinformatics",
-   "multi_omics"
-  ],
-  "method_basis": {
-   "bioinformatics": "stated",
-   "multi_omics": "suggested"
-  },
-  "omics_layers": [
-   "metagenomics",
-   "genomics"
-  ],
-  "method_evidence": {
-   "bioinformatics": "Approaches may span molecular genetics, functional genomics, pangenomics, experimental microbiology, and ecological analysis, along with computational biology, data science, and artificial intelligence (AI) /machine learning (ML) methods w…",
-   "multi_omics": "Mentions metagenomics, genomics"
-  },
-  "methods_version": 2
- },
- {
   "id": "9145ade714",
   "title": "Assistant or Associate Professor position, Environmental Health",
   "institution": "Duke University",
@@ -9337,7 +12959,7 @@
   ],
   "date_posted": "2026-10-07",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-06",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-05",
   "review_date": null,
   "review_text": "",
@@ -9431,88 +13053,6 @@
   "salary": "Salary will be commensurate with qualifications and experience.",
   "board_job_type": "Faculty",
   "summary": "Assistant Professor (Tenure-Track) in Biosensing, Canada Impact+ Emerging Leaders Program, Department of Biomedical Engineering, RL#L001829 Program Description The Canada Impact+ Emerging Leaders program is a one-time initiative designed to support institutions in recruiting internationally based Early Career Researchers to Canada. Emerging Leaders will receive research funding and institutional support to advance…",
-  "status": "closed",
-  "closed_reason": "not seen recently",
-  "priority": "normal",
-  "priority_reason": "",
-  "inst_version": 2,
-  "methods": [],
-  "method_basis": {},
-  "omics_layers": [],
-  "method_evidence": {},
-  "methods_version": 2
- },
- {
-  "id": "f77e9b488a",
-  "title": "Assistant Professor of Plant Pathology",
-  "institution": "University of California, Davis",
-  "inst_types": [
-   "r1",
-   "landgrant",
-   "med_school"
-  ],
-  "inst_type_label": "R1 · Land-grant · Has a medical school",
-  "carnegie": "R1: Doctoral – very high research activity",
-  "control": "Public",
-  "matched_institution": "University of California-Davis",
-  "location": {
-   "city": "Davis",
-   "region": "California",
-   "country_code": "US",
-   "country": "United States",
-   "world_region": "North America",
-   "lat": 38.53967,
-   "lon": -121.74957,
-   "precision": "institution"
-  },
-  "url": "https://jobs.sciencecareers.org/job/680459/assistant-professor-of-plant-pathology/",
-  "sources": [
-   {
-    "id": "sciencecareers",
-    "name": "Science Careers (AAAS)",
-    "url": "https://jobs.sciencecareers.org/job/680459/assistant-professor-of-plant-pathology/"
-   }
-  ],
-  "ranks": [
-   "assistant"
-  ],
-  "rank_label": "Assistant",
-  "tenure": [
-   "tenure-track"
-  ],
-  "tenure_label": "Tenure-track",
-  "domains": [
-   "human_health",
-   "animal_health",
-   "plant",
-   "agriculture",
-   "environment"
-  ],
-  "microbiome_terms": [
-   "host-microbiome",
-   "microbial communities",
-   "microbial ecology",
-   "microbiomes"
-  ],
-  "date_posted": "2026-09-30",
-  "first_seen": "2026-10-22",
-  "last_seen": "2026-10-30",
-  "last_checked": "2026-10-29",
-  "review_date": null,
-  "review_text": "",
-  "deadline": null,
-  "deadline_text": "",
-  "listing_expires": "2026-10-30",
-  "until_filled": false,
-  "effort": {},
-  "effort_label": "",
-  "effort_text": "",
-  "effort_focus": "unstated",
-  "teaching_load": "",
-  "employment": "Full-Time",
-  "salary": "See job description.",
-  "board_job_type": "Faculty",
-  "summary": "Assistant Professor of Plant Pathology Position Overview: The salary range for this position is $106,800 - $130,700 (annual). \"Off-scale salaries\" and other components of pay, i.e., a salary that is higher than the published system-wide salary at the designated rank and step, are offered when necessary to meet competitive conditions, qualifications, and experience. The Department of Plant Pathology in the College of…",
   "status": "closed",
   "closed_reason": "not seen recently",
   "priority": "normal",
@@ -10314,82 +13854,6 @@
   "methods_version": 2
  },
  {
-  "id": "880b8680b7",
-  "title": "Assistant or Associate Professor of Anthropology",
-  "institution": "University of Alaska Anchorage",
-  "inst_types": [
-   "masters"
-  ],
-  "inst_type_label": "PUI – master's",
-  "carnegie": "Master's college/university (larger programs)",
-  "control": "Public",
-  "matched_institution": "University of Alaska Anchorage",
-  "location": {
-   "city": "Anchorage",
-   "region": "Alaska",
-   "country_code": "US",
-   "country": "United States",
-   "world_region": "North America",
-   "lat": 61.19016,
-   "lon": -149.82619,
-   "precision": "institution"
-  },
-  "url": "https://jobs.chronicle.com/job/38029759/assistant-or-associate-professor-of-anthropology-/",
-  "sources": [
-   {
-    "id": "chronicle",
-    "name": "The Chronicle of Higher Education Jobs",
-    "url": "https://jobs.chronicle.com/job/38029759/assistant-or-associate-professor-of-anthropology-/"
-   }
-  ],
-  "ranks": [
-   "assistant",
-   "associate"
-  ],
-  "rank_label": "Assistant / Associate",
-  "tenure": [
-   "tenure-track"
-  ],
-  "tenure_label": "Tenure-track",
-  "domains": [
-   "human_health",
-   "ocean",
-   "computational"
-  ],
-  "microbiome_terms": [
-   "microbiome"
-  ],
-  "date_posted": "2026-08-25",
-  "first_seen": "2026-10-22",
-  "last_seen": "2026-10-24",
-  "last_checked": "2026-10-22",
-  "review_date": "2026-09-24",
-  "review_text": "Application review will begin on September 24, 2026.",
-  "deadline": null,
-  "deadline_text": "",
-  "listing_expires": "2026-10-25",
-  "until_filled": false,
-  "effort": {},
-  "effort_label": "",
-  "effort_text": "",
-  "effort_focus": "unstated",
-  "teaching_load": "",
-  "employment": "Full-Time",
-  "salary": "UNAC Grade 30, Assistant $66,462 -$77,099, Associate $73,458 - $88,867",
-  "board_job_type": "",
-  "summary": "The Department of Anthropology and Geography at the University of Alaska Anchorage (UAA) invites applications for an Assistant or Associate Professor of Anthropology with a specialty in Biological Anthropology. The faculty member hired for this position will teach lower-division undergraduate courses in anthropology and biological anthropology, as well as upper-division and graduate courses aligned with their…",
-  "status": "closed",
-  "closed_reason": "not seen recently",
-  "priority": "low",
-  "priority_reason": "Review began Sep 24, 2026 — application may be too late",
-  "inst_version": 2,
-  "methods": [],
-  "method_basis": {},
-  "omics_layers": [],
-  "method_evidence": {},
-  "methods_version": 2
- },
- {
   "id": "3234dac6d4",
   "title": "Assistant Professor (Canada Impact+ Emerging Leader)",
   "institution": "Department of Molecular & Cellular Biology",
@@ -10592,7 +14056,7 @@
   ],
   "date_posted": "2026-05-15",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-28",
   "last_checked": "2026-11-05",
   "review_date": null,
   "review_text": "",
