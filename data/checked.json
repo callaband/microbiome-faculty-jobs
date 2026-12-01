@@ -219,6 +219,10 @@
 "on": "2026-11-26",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3580813/assistant-project-scientist-igi-s-entrepreneurial-fellows-program-innovative-genomics-institute/": {
+"on": "2026-12-01",
+"why": "title is not a faculty rank"
+},
 "https://fems-microbiology.org/opportunities/biological-scientist/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
@@ -264,7 +268,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-11-29",
+"on": "2026-12-01",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -1245,6 +1249,14 @@
 },
 "https://universitypositions.eu/jobs/830220745-assistant-professor-in-accounting": {
 "on": "2026-11-26",
+"why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/839989539-lecturer-in-health-data-science": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/840299536-docent-klimaatontwerp-en-bouwfysica": {
+"on": "2026-12-01",
 "why": "no microbiome terms in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179547673": {
@@ -3555,6 +3567,10 @@
 "on": "2026-11-26",
 "why": "title is not a faculty rank"
 },
+"https://www.mpg.de/27117622/2026-11-group-leader": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
 "https://www.mpg.de/job-35e63a4ccb0c5d8e8f9cfe47ff6514d6": {
 "on": "2026-11-26",
 "why": "title is not a faculty rank"
@@ -5739,6 +5755,10 @@
 "on": "2026-11-25",
 "why": "no microbiome terms in the posting"
 },
+"https://www.timeshighereducation.com/unijobs/listing/418015/lecturer-senior-lecturer-in-diagnostic-imaging": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
 "https://www.timeshighereducation.com/unijobs/listing/418017/tenure-track-professor-associate-professor-assistant-professor-in-non-communicable-diseases-": {
 "on": "2026-11-25",
 "why": "no microbiome terms in the posting"
@@ -5841,6 +5861,102 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418099/lecturer-chinese-studies": {
 "on": "2026-11-28",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418102/assistant-professor-lecturer-in-international-business": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418103/associate-assistant-professor-lecturer-in-accounting": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418104/associate-assistant-professor-lecturer-in-economics": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418105/associate-assistant-professor-lecturer-in-esl-eap-tesol": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418106/associate-assistant-professor-lecturer-in-physical-education": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418107/associate-assistant-professor-lecturer-in-sports-management": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418108/associate-assistant-professor-in-product-or-graphic-design": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418109/associate-assistant-professor-lecturer-in-finance": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418110/associtate-assistant-professor-lecturer-in-computer-science": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418112/associate-assistant-professor-in-communications-general-": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418113/associate-assistant-professor-in-communications-media-and-journalism-": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418120/lecturer-biomedical-sciences": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418122/senior-lecturer-education-focused-veterinary-clinical-skills": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418124/lecturer-a-school-of-mathematical-sciences": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418125/associate-lecturer-lecturer-in-clinical-education": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418126/prof-s-assoc-prof-s-assist-prof-s-department-of-computer-science-and-engineering": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418130/research-assistant-professor-department-of-cultural-studies-and-department-of-chinese": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418132/research-assistant-professor-department-of-digital-arts-and-creative-industries": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418133/associate-professor-of-teaching-assistant-professor-of-teaching-senior-lecturer-gs": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418134/chair-professor-and-dean-wu-jieh-yee-school-of-interdisciplinary-studies": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418136/research-assistant-professor-school-of-graduate-studies": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418141/professor-of-practice-associate-professor-of-practice-in-the-school-of-future-media": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418165/lecturer-in-ict-computer-science-networking-and-iot-": {
+"on": "2026-12-01",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418166/senior-lecturer-in-engineering-project-management": {
+"on": "2026-12-01",
 "why": "no microbiome terms in the posting"
 }
 }
