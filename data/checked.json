@@ -235,6 +235,10 @@
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
 },
+"https://fems-microbiology.org/opportunities/website-development-project-manager/": {
+"on": "2026-12-03",
+"why": "title is not a faculty rank"
+},
 "https://jobrxiv.org/?post_type=job_listing&p=156414": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -268,7 +272,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-02",
+"on": "2026-12-03",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -1169,6 +1173,10 @@
 },
 "https://jobs.sciencecareers.org/job/681335/senior-mems-development-engineer-scientist-pathogen/": {
 "on": "2026-11-20",
+"why": "title is not a faculty rank"
+},
+"https://jobs.sciencecareers.org/job/681461/head-department-of-microbiology-and-immunology/": {
+"on": "2026-12-03",
 "why": "title is not a faculty rank"
 },
 "https://universitypositions.eu/jobs/311070060-professur-w2-mit-tenure-track-w3-": {
@@ -6053,6 +6061,30 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418227/2027-english-department-lecturer-position-in-english": {
 "on": "2026-12-02",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418242/senior-lecturer-associate-professor-in-plant-and-horticultural-science-nwafu": {
+"on": "2026-12-03",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418243/senior-lecturer-associate-professor-in-agribusiness-horticultural-production-and-science-nwafu": {
+"on": "2026-12-03",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418247/lecturer-in-sports-therapy-he-": {
+"on": "2026-12-03",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418248/lecturer-in-health-foundation-year": {
+"on": "2026-12-03",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418263/professor-and-head-of-department-of-politics-and-public-administration": {
+"on": "2026-12-03",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418265/senior-lecturer-in-microbiology": {
+"on": "2026-12-03",
 "why": "no microbiome terms in the posting"
 }
 }
