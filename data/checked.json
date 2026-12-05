@@ -231,6 +231,26 @@
 "on": "2026-12-04",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3582508/open-rank-assistant-professor-or-associate-professor-sod-microbial-pathogenesis/": {
+"on": "2026-12-05",
+"why": "no microbiome terms in the posting"
+},
+"https://careers.insidehighered.com/job/3583198/assistant-professor-of-microbial-interactions/": {
+"on": "2026-12-05",
+"why": "no microbiome terms in the posting"
+},
+"https://careers.insidehighered.com/job/3583271/open-rank-assistant-associate-or-full-professor/": {
+"on": "2026-12-05",
+"why": "no microbiome terms in the posting"
+},
+"https://careers.insidehighered.com/job/3583289/assistant-or-associate-professor-fungal-biology-mycology/": {
+"on": "2026-12-05",
+"why": "no microbiome terms in the posting"
+},
+"https://careers.insidehighered.com/job/3583601/assistant-professor-of-wetland-ecology-and-management/": {
+"on": "2026-12-05",
+"why": "no microbiome terms in the posting"
+},
 "https://fems-microbiology.org/opportunities/biological-scientist/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
@@ -280,7 +300,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-04",
+"on": "2026-12-05",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -337,6 +357,10 @@
 },
 "https://jobrxiv.org/job/assistant-or-associate-professor-in-environmental-analytical-chemistry/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/assistant-or-associate-professor-in-mechatronics-robotics/": {
+"on": "2026-12-05",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/assistant-professor-36/": {
@@ -789,6 +813,10 @@
 },
 "https://jobrxiv.org/job/senior-lecturer-in-human-computer-interaction/": {
 "on": "2026-11-21",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/senior-lecturer-in-medical-bioinformatics-with-a-specialization-in-computational-biology/": {
+"on": "2026-12-05",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/senior-lecturer-in-microelectronics/": {
