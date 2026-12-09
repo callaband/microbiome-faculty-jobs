@@ -304,7 +304,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-08",
+"on": "2026-12-09",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -1139,6 +1139,10 @@
 "on": "2026-12-08",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38075018/uc-cooperative-extension-produce-safety-advisor/": {
+"on": "2026-12-09",
+"why": "title is not a faculty rank"
+},
 "https://jobs.sciencecareers.org/job/679610/tenure-track-faculty-position-in-plant-or-microbial-glycoscience-at-uga-ccrc/": {
 "on": "2026-10-27",
 "why": "no microbiome terms in the posting"
@@ -1389,6 +1393,10 @@
 },
 "https://universitypositions.eu/jobs/853830275-assistant-professor-energy-systems-and-strategic-autonomy": {
 "on": "2026-12-08",
+"why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/855278522-professorship-in-intercultural-theology-world-christianity-open-rank": {
+"on": "2026-12-09",
 "why": "no microbiome terms in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179547673": {
@@ -6321,6 +6329,38 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418415/lecturer-biochemistry-": {
 "on": "2026-12-08",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418429/lecturer-in-the-centre-for-civil-society-and-governance-": {
+"on": "2026-12-09",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418432/lecturer-mathematics-education-": {
+"on": "2026-12-09",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418435/lecturer-in-urbanism": {
+"on": "2026-12-09",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418436/lecturer-in-physiotherapy": {
+"on": "2026-12-09",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418440/associate-professor-professor-sport-and-exercise-science": {
+"on": "2026-12-09",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418447/lecturer-practice-senior-lecturer-practice-in-emergency-medicine": {
+"on": "2026-12-09",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418453/associate-professor-professor-power-engineering": {
+"on": "2026-12-09",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418493/lecturer-in-pharmacology": {
+"on": "2026-12-09",
 "why": "no microbiome terms in the posting"
 }
 }
