@@ -255,6 +255,14 @@
 "on": "2026-12-06",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3585496/life-science-research-professional-1/": {
+"on": "2026-12-11",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3585497/life-science-research-professional-2/": {
+"on": "2026-12-11",
+"why": "title is not a faculty rank"
+},
 "https://fems-microbiology.org/opportunities/biological-scientist/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
@@ -304,7 +312,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-10",
+"on": "2026-12-11",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -679,6 +687,10 @@
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/lecturer-in-health-science/": {
+"on": "2026-12-11",
+"why": "part-time"
+},
 "https://jobrxiv.org/job/lecturer-in-mathematics-or-statistics-2/": {
 "on": "2026-11-29",
 "why": "no microbiome terms in the posting"
@@ -709,6 +721,10 @@
 },
 "https://jobrxiv.org/job/lecturer-robotics-and-mechatronics-engineering/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/lecturer-senior-lecturer-in-small-animal-clinical-studies-anaesthesia/": {
+"on": "2026-12-11",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/lecturer-teaching-in-bio-id-maternity-cover-2/": {
@@ -6453,6 +6469,34 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418529/associate-professor-assistant-professor-department-of-economics": {
 "on": "2026-12-10",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418532/lecturer-nursing-tf-": {
+"on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418544/lecturer-senior-lecturer-in-public-health-management": {
+"on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418545/faculty-general-manager-university-of-sydney-business-school": {
+"on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418546/lecturer-senior-lecturer-in-clinical-psychology": {
+"on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418548/senior-lecturer-pharmacy": {
+"on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418549/senior-lecturer-pharmacy": {
+"on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418555/lecturer-in-food-and-nutrition-science": {
+"on": "2026-12-11",
 "why": "no microbiome terms in the posting"
 }
 }
