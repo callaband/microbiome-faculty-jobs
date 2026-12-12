@@ -312,7 +312,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-11",
+"on": "2026-12-12",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -619,6 +619,10 @@
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/division-of-health-and-society-dhes-assistant-associate-or-full-professor/": {
+"on": "2026-12-12",
+"why": "no microbiome terms in the posting"
+},
 "https://jobrxiv.org/job/division-of-medical-physics-assistant-or-associate-professor/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -634,6 +638,10 @@
 "https://jobrxiv.org/job/endowed-chair-assistant-associate-professor-in-indigenous-forestry-2/": {
 "on": "2026-12-04",
 "why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/epidemiology-department-non-senate-faculty-nsf-unit-18-pre-six-lecturer-for-ay26-27/": {
+"on": "2026-12-12",
+"why": "part-time"
 },
 "https://jobrxiv.org/job/fixed-term-senior-lecturer-in-environmental-law-and-eu-law/": {
 "on": "2026-11-19",
@@ -765,6 +773,10 @@
 },
 "https://jobrxiv.org/job/multiple-tenure-track-assistant-professor-positions-in-computer-science/": {
 "on": "2026-11-10",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/neurogenetics-clinical-faculty/": {
+"on": "2026-12-12",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/new-york-university-arts-and-science-27778-assistant-professor-of-biology-computational-ai/": {
@@ -3755,6 +3767,14 @@
 "on": "2026-12-04",
 "why": "title is not a faculty rank"
 },
+"https://www.mpg.de/27146973/research-software-engineer-gpu-accelerated-computing": {
+"on": "2026-12-12",
+"why": "title is not a faculty rank"
+},
+"https://www.mpg.de/27147042/firstlight-project-scientist": {
+"on": "2026-12-12",
+"why": "title is not a faculty rank"
+},
 "https://www.mpg.de/job-35e63a4ccb0c5d8e8f9cfe47ff6514d6": {
 "on": "2026-11-26",
 "why": "title is not a faculty rank"
@@ -6493,6 +6513,18 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418549/senior-lecturer-pharmacy": {
 "on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418550/professor-of-nursing-and-head-of-discipline-undergraduate-nursing": {
+"on": "2026-12-12",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418551/lecturer-australian-centre-on-china-in-the-world": {
+"on": "2026-12-12",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418553/lecturer-enabling-programs-teaching-focused-": {
+"on": "2026-12-12",
 "why": "no microbiome terms in the posting"
 },
 "https://www.timeshighereducation.com/unijobs/listing/418555/lecturer-in-food-and-nutrition-science": {
