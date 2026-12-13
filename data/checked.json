@@ -312,7 +312,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-12",
+"on": "2026-12-13",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -502,6 +502,10 @@
 "https://jobrxiv.org/job/associate-lecturer-teaching-2/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/associate-lecturer-teaching-in-risk-and-resilience-engineering/": {
+"on": "2026-12-13",
+"why": "part-time"
 },
 "https://jobrxiv.org/job/associate-or-full-professor-in-innovative-cancer-research/": {
 "on": "2026-12-10",
@@ -750,6 +754,10 @@
 "https://jobrxiv.org/job/lecturer-teaching-technologies-in-digital-humanities/": {
 "on": "2026-11-22",
 "why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/machine-learning-lecturer-master-of-quantitative-economics/": {
+"on": "2026-12-13",
+"why": "part-time"
 },
 "https://jobrxiv.org/job/math-science-instructor-for-geoforce/": {
 "on": "2026-11-05",
@@ -1449,6 +1457,10 @@
 },
 "https://universitypositions.eu/jobs/856998673-professor-in-clinical-pharmacy-open-rank": {
 "on": "2026-12-10",
+"why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/866998851-w3-professorship-in-general-and-theoretical-sociology": {
+"on": "2026-12-13",
 "why": "no microbiome terms in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179547673": {
@@ -6493,6 +6505,10 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418532/lecturer-nursing-tf-": {
 "on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418543/lecturer-senior-lecturer-in-rehabilitation-and-exercise-therapy": {
+"on": "2026-12-13",
 "why": "no microbiome terms in the posting"
 },
 "https://www.timeshighereducation.com/unijobs/listing/418544/lecturer-senior-lecturer-in-public-health-management": {
