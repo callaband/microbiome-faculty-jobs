@@ -312,7 +312,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-13",
+"on": "2026-12-14",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -714,6 +714,10 @@
 "https://jobrxiv.org/job/lecturer-in-medical-science/": {
 "on": "2026-11-24",
 "why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/lecturer-in-physiology/": {
+"on": "2026-12-14",
+"why": "part-time"
 },
 "https://jobrxiv.org/job/lecturer-in-software-engineering-and-or-cyber-security/": {
 "on": "2026-11-05",
@@ -6479,6 +6483,10 @@
 "on": "2026-12-10",
 "why": "no microbiome terms in the posting"
 },
+"https://www.timeshighereducation.com/unijobs/listing/418520/lecturer-in-bioinorganic-chemistry-and-chemical-biology": {
+"on": "2026-12-14",
+"why": "no microbiome terms in the posting"
+},
 "https://www.timeshighereducation.com/unijobs/listing/418523/lecturer-nursing-teaching-focused-": {
 "on": "2026-12-10",
 "why": "no microbiome terms in the posting"
@@ -6545,6 +6553,26 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418555/lecturer-in-food-and-nutrition-science": {
 "on": "2026-12-11",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418572/associate-professor-professor-cloud-systems-security": {
+"on": "2026-12-14",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418573/lecturer-in-small-animal-clinical-studies-anaesthesia": {
+"on": "2026-12-14",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418575/lecturer-health-care-apprenticeships": {
+"on": "2026-12-14",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418576/lecturer-in-beauty-therapy-fe-": {
+"on": "2026-12-14",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418592/lecturer-in-production-animal-medicine-ruminants-": {
+"on": "2026-12-14",
 "why": "no microbiome terms in the posting"
 }
 }
