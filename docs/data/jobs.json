@@ -1,5 +1,93 @@
 [
  {
+  "id": "79130b7f49",
+  "title": "Assistant Professor – Cancer Biology – Wake Forest University School of Medicine (WFUSM)",
+  "institution": "Advocate Health",
+  "inst_types": [
+   "r2",
+   "med_school"
+  ],
+  "inst_type_label": "R2 · Has a medical school",
+  "carnegie": "R2: Doctoral – high research activity",
+  "control": "Private nonprofit",
+  "matched_institution": "Wake Forest University",
+  "inst_version": 2,
+  "location": {
+   "city": "Winston Salem",
+   "region": "North Carolina",
+   "country_code": "US",
+   "country": "United States",
+   "world_region": "North America",
+   "lat": 36.13361,
+   "lon": -80.27745,
+   "precision": "institution"
+  },
+  "url": "https://jobs.sciencecareers.org/job/681621/assistant-professor-cancer-biology-wake-forest-university-school-of-medicine-wfusm-/",
+  "sources": [
+   {
+    "id": "sciencecareers",
+    "name": "Science Careers (AAAS)",
+    "url": "https://jobs.sciencecareers.org/job/681621/assistant-professor-cancer-biology-wake-forest-university-school-of-medicine-wfusm-/"
+   }
+  ],
+  "ranks": [
+   "assistant"
+  ],
+  "rank_label": "Assistant",
+  "tenure": [
+   "tenure-track"
+  ],
+  "tenure_label": "Tenure-track",
+  "domains": [
+   "human_health",
+   "plant"
+  ],
+  "methods": [
+   "bioinformatics"
+  ],
+  "method_basis": {
+   "bioinformatics": "suggested"
+  },
+  "omics_layers": [
+   "genomics"
+  ],
+  "method_evidence": {
+   "bioinformatics": "Departmental faculty engage in cutting edge research on signaling, genomics, metabolism, microbiome, immuno-oncology, therapeutic development, and metastatic mechanisms in a range of cancers including breast, lung, prostate, brain, leukemi…"
+  },
+  "methods_version": 2,
+  "microbiome_terms": [
+   "microbiome"
+  ],
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "review_date": null,
+  "review_text": "",
+  "deadline": null,
+  "deadline_text": "",
+  "listing_expires": "2027-01-14",
+  "until_filled": true,
+  "effort": {},
+  "effort_label": "",
+  "effort_text": "",
+  "effort_focus": "unstated",
+  "teaching_load": "",
+  "employment": "Full-Time",
+  "salary": "Salary commensurate with experience",
+  "board_job_type": "Medical Doctor ,\n PhD Fellowship",
+  "summary": "The Department of Cancer Biology at the Wake Forest University School of Medicine is the discovery science hub for the Atrium Health Wake Forest Baptist Comprehensive Cancer Center (AHWFBCCC). Departmental faculty engage in cutting edge research on signaling, genomics, metabolism, microbiome, immuno-oncology, therapeutic development, and metastatic mechanisms in a range of cancers including breast, lung, prostate…",
+  "details_unavailable": "",
+  "search_terms": [],
+  "language": "en",
+  "original_title": "",
+  "translated": null,
+  "status": "open",
+  "closed_reason": null,
+  "priority": "normal",
+  "priority_reason": ""
+ },
+ {
   "id": "6b86809c7b",
   "title": "Assistant Professor",
   "institution": "UNC Charlotte",
@@ -8394,12 +8482,12 @@
   "date_posted": "2026-06-26",
   "first_seen": "2026-10-22",
   "last_seen": "2026-12-16",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-16",
   "review_date": "2026-10-01",
   "review_text": "The deadline for assuring full consideration is October 1st, 2026;",
   "deadline": null,
   "deadline_text": "",
-  "listing_expires": "2027-02-07",
+  "listing_expires": "2027-02-15",
   "until_filled": false,
   "effort": {},
   "effort_label": "",
@@ -8750,12 +8838,12 @@
   "date_posted": "2026-07-09",
   "first_seen": "2026-10-22",
   "last_seen": "2026-12-16",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-16",
   "review_date": null,
   "review_text": "",
   "deadline": null,
   "deadline_text": "",
-  "listing_expires": "2027-02-07",
+  "listing_expires": "2027-02-15",
   "until_filled": false,
   "effort": {},
   "effort_label": "",
