@@ -263,6 +263,10 @@
 "on": "2026-12-11",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3586773/lab-specialist-i-department-of-genetics-and-biochemistry/": {
+"on": "2026-12-16",
+"why": "title is not a faculty rank"
+},
 "https://fems-microbiology.org/opportunities/biological-scientist/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
@@ -312,7 +316,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-15",
+"on": "2026-12-16",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -539,6 +543,10 @@
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/associate-professor-of-engineering-mechanical-engineering/": {
+"on": "2026-12-16",
+"why": "part-time"
+},
 "https://jobrxiv.org/job/associate-professor-of-molecular-bone-histology-and-forensic-anthropology/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -593,6 +601,10 @@
 },
 "https://jobrxiv.org/job/cell-biology-of-disease-tenure-track-faculty-position/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/chair-department-of-nuclear-medicine-and-theranostics/": {
+"on": "2026-12-16",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/clinical-professor-of-gastrointestinal-cancer-research/": {
@@ -859,6 +871,14 @@
 "on": "2026-11-13",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/professor-of-translational-paediatrics-and-specialist-physician-in-paediatrics-at-uppsala-university-childrens-hospital/": {
+"on": "2026-12-16",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/professor-or-assistant-associate-professor-in-theoretical-ecology-and-evolutionary-biology/": {
+"on": "2026-12-16",
+"why": "no microbiome terms in the posting"
+},
 "https://jobrxiv.org/job/project-management-instructor-pool-ucla-extension-2/": {
 "on": "2026-11-08",
 "why": "title is not a faculty rank"
@@ -949,6 +969,10 @@
 },
 "https://jobrxiv.org/job/tenure-track-assistant-professor-mathematical-foundations-of-ai-and-formal-reasoning/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/tenure-track-assistant-professor-or-associate-professor-in-veterinary-anatomy/": {
+"on": "2026-12-16",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/tenure-track-assistant-professor-or-higher-medical-geneticist/": {
@@ -1494,6 +1518,10 @@
 "https://universitypositions.eu/jobs/875720824-assistant-professor-in-experimental-optics-and-photonics": {
 "on": "2026-12-15",
 "why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/876140946-docent-veiligheidskunde-kwaliteit-en-veiligheid-van-zorg": {
+"on": "2026-12-16",
+"why": "part-time"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179547673": {
 "on": "2026-10-27",
@@ -6673,6 +6701,22 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418676/associate-professor-public-health": {
 "on": "2026-12-15",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418690/lecturer-in-sport-and-exercise-biomechanics": {
+"on": "2026-12-16",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418700/lecturer-education-focused-pre-clinical-basic-sciences-": {
+"on": "2026-12-16",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418701/lecturer-b-school-of-medicine": {
+"on": "2026-12-16",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418704/lecturer-audiology": {
+"on": "2026-12-16",
 "why": "no microbiome terms in the posting"
 }
 }
