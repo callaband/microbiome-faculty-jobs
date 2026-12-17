@@ -55,6 +55,10 @@
 "on": "2026-10-28",
 "why": "no microbiome terms in the posting"
 },
+"https://careers.insidehighered.com/job/3552757/senior-bioprocess-development-scientist-protein-production/": {
+"on": "2026-12-17",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3553110/financial-analyst-school-of-physics/": {
 "on": "2026-10-28",
 "why": "title is not a faculty rank"
@@ -267,6 +271,14 @@
 "on": "2026-12-16",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3587602/life-science-research-professional-1/": {
+"on": "2026-12-17",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3587845/lab-specialist-plastic-surgery/": {
+"on": "2026-12-17",
+"why": "title is not a faculty rank"
+},
 "https://fems-microbiology.org/opportunities/biological-scientist/": {
 "on": "2026-11-05",
 "why": "title is not a faculty rank"
@@ -316,7 +328,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-16",
+"on": "2026-12-17",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -791,6 +803,10 @@
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/mcgill-university-27778-assistant-professor-tenure-track-in-molecular-and-cellular-neurobiology/": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
 "https://jobrxiv.org/job/medical-assistant-ii-faculty-practice-plan/": {
 "on": "2026-11-13",
 "why": "no microbiome terms in the posting"
@@ -1061,6 +1077,10 @@
 },
 "https://jobrxiv.org/job/university-of-colorado-boulder-27778-tenure-track-assistant-professor/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/university-of-victoria-27778-tier-2-canada-research-chair-crc-in-molecular-and-integrative-physiology-2/": {
+"on": "2026-12-17",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/university-of-washington-27778-assistant-professor-tenure-track-university-of-washington-ece/": {
@@ -3866,6 +3886,10 @@
 "https://www.mpg.de/27156881/personal-assistant-to-support-the-director": {
 "on": "2026-12-16",
 "why": "title is not a faculty rank"
+},
+"https://www.mpg.de/27160163/max-planck-research-group-leader-w2-in-molecular-design1": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
 },
 "https://www.mpg.de/job-35e63a4ccb0c5d8e8f9cfe47ff6514d6": {
 "on": "2026-11-26",
@@ -6737,6 +6761,78 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418704/lecturer-audiology": {
 "on": "2026-12-16",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418720/associate-professor-professor-in-ophthalmology-research-retina-glaucoma-cornea-": {
+"on": "2026-12-17",
+"why": "part-time"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418723/head-of-discipline-paediatrics-and-child-health-and-john-beveridge-professor": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418724/associate-professor-professor-medical-education-": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418725/senior-lecturer-geology": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418726/pukenga-pukenga-matua-lecturer-senior-lecturer-in-mechatronics": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418728/lecturer-or-senior-lecturer-public-health": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418738/assistant-professor-of-teaching-division-of-industrial-data-science": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418739/assistant-professor-of-teaching-division-of-artificial-intelligence": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418740/research-assistant-professor-department-of-gov-and-school-of-graduate-studies-ips": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418742/professor-associate-professor-assistant-professor-in-creative-industries-daci": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418745/associate-professor-of-teaching-assistant-professor-of-teaching-department-of-management": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418746/research-assistant-professor-office-of-the-faculty-of-business": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418749/chair-professor-department-of-accountancy": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418750/associate-professor-assistant-professor-division-of-artificial-intelligence": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418752/chair-professor-professor-associate-professor-assistant-professor-lingnan-60": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418758/pukenga-pukenga-matua-lecturer-senior-lecturer-in-cybersecurity": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418761/tenure-track-assoc-professor-assistant-professor-in-culture-social-inequality-and-digital-society": {
+"on": "2026-12-17",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418768/lecturer-occupational-therapist": {
+"on": "2026-12-17",
 "why": "no microbiome terms in the posting"
 }
 }
