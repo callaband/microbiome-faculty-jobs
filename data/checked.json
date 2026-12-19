@@ -55,6 +55,10 @@
 "on": "2026-10-28",
 "why": "no microbiome terms in the posting"
 },
+"https://careers.insidehighered.com/job/3550602/associate-scientist/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
 "https://careers.insidehighered.com/job/3552757/senior-bioprocess-development-scientist-protein-production/": {
 "on": "2026-12-17",
 "why": "title is not a faculty rank"
@@ -259,6 +263,10 @@
 "on": "2026-12-06",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3585042/associate-professor-or-full-professor-of-circular-bioeconomy-systems/": {
+"on": "2026-12-19",
+"why": "no microbiome terms in the posting"
+},
 "https://careers.insidehighered.com/job/3585496/life-science-research-professional-1/": {
 "on": "2026-12-11",
 "why": "title is not a faculty rank"
@@ -279,6 +287,10 @@
 "on": "2026-12-17",
 "why": "title is not a faculty rank"
 },
+"https://careers.insidehighered.com/job/3587745/lecturer-track-faculty-position-specializing-in-biotechnology-biomanufacturing/": {
+"on": "2026-12-19",
+"why": "no microbiome terms in the posting"
+},
 "https://careers.insidehighered.com/job/3587845/lab-specialist-plastic-surgery/": {
 "on": "2026-12-17",
 "why": "title is not a faculty rank"
@@ -290,6 +302,14 @@
 "https://careers.insidehighered.com/job/3588814/lecturer/": {
 "on": "2026-12-18",
 "why": "part-time"
+},
+"https://careers.insidehighered.com/job/3589106/assistant-associate-full-project-scientist-protist-genome-annotation/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
+"https://careers.insidehighered.com/job/3589409/associate-full-project-scientist-protist-cultivation-and-genomics/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
 },
 "https://fems-microbiology.org/opportunities/biological-scientist/": {
 "on": "2026-11-05",
@@ -340,7 +360,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-18",
+"on": "2026-12-19",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -401,6 +421,10 @@
 },
 "https://jobrxiv.org/job/assistant-or-associate-professor-in-mechatronics-robotics/": {
 "on": "2026-12-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/assistant-or-associate-professor-in-radio-frequency-systems-and-electromagnetic-resilience/": {
+"on": "2026-12-19",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/assistant-or-associate-professor-in-semiconductors/": {
@@ -531,6 +555,10 @@
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/associate-lecturer-lecturer/": {
+"on": "2026-12-19",
+"why": "part-time"
+},
 "https://jobrxiv.org/job/associate-lecturer-teaching-2/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -625,6 +653,14 @@
 },
 "https://jobrxiv.org/job/canada-impact-emerging-leader-assistant-professor-in-functional-genomics-generative-biology-for-plant-adaptation/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/canada-research-chair-tier-1-or-tier-2-in-cybersecurity-engineering/": {
+"on": "2026-12-19",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/canada-research-chair-tier-1-or-tier-2-in-semiconductors-and-advanced-electronic-technologies-engineering/": {
+"on": "2026-12-19",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/cell-biology-of-disease-tenure-track-faculty-position/": {
@@ -953,6 +989,10 @@
 },
 "https://jobrxiv.org/job/senior-lecturer-in-microelectronics/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/senior-lecturer-in-orofacial-medicine/": {
+"on": "2026-12-19",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/senior-lecturer-of-toxicology/": {
@@ -1291,6 +1331,10 @@
 "on": "2026-12-18",
 "why": "title is not a faculty rank"
 },
+"https://jobs.chronicle.com/job/38080684/research-services-laboratory-professional-intermediate-level-/": {
+"on": "2026-12-19",
+"why": "title is not a faculty rank"
+},
 "https://jobs.sciencecareers.org/job/679610/tenure-track-faculty-position-in-plant-or-microbial-glycoscience-at-uga-ccrc/": {
 "on": "2026-10-27",
 "why": "no microbiome terms in the posting"
@@ -1601,6 +1645,14 @@
 },
 "https://universitypositions.eu/jobs/883423445-lecturer-in-integrated-geological-petrophysical-and-geophysical-characterisation": {
 "on": "2026-12-18",
+"why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/884507591-professorship-in-comparative-gdr-and-transformation-history-w3": {
+"on": "2026-12-19",
+"why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/885177544-junior-startup-community-manager-lecturer-in-entrepreneurship": {
+"on": "2026-12-19",
 "why": "no microbiome terms in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179547673": {
