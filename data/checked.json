@@ -364,7 +364,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-20",
+"on": "2026-12-21",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -771,6 +771,10 @@
 "on": "2026-11-17",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/lecturer-in-agricultural-science-and-data-analytics/": {
+"on": "2026-12-21",
+"why": "part-time"
+},
 "https://jobrxiv.org/job/lecturer-in-applied-mathematics-mathematical-physics/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -830,6 +834,10 @@
 "https://jobrxiv.org/job/lecturer-senior-lecturer-in-small-animal-clinical-studies-anaesthesia/": {
 "on": "2026-12-11",
 "why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/lecturer-teaching-4/": {
+"on": "2026-12-21",
+"why": "part-time"
 },
 "https://jobrxiv.org/job/lecturer-teaching-in-bio-id-maternity-cover-2/": {
 "on": "2026-11-05",
@@ -1063,6 +1071,10 @@
 "on": "2026-11-24",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/tenure-track-assistant-professor-positions-in-veterinary-medicine/": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
 "https://jobrxiv.org/job/tenure-track-assistant-professor-statistics/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -1109,6 +1121,18 @@
 },
 "https://jobrxiv.org/job/trivedi-institute-for-space-and-global-biomedicine-university-of-pittsburgh-school-of-medicine-27778-job-description-faculty-professor-associate-full-time-26005746/": {
 "on": "2026-12-04",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/ucsf-fresno-inspire-health-gastroenterology-faculty-opportunity-2/": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/ucsf-fresno-inspire-health-infectious-disease-faculty-position-2/": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/ucsf-fresno-inspire-health-non-invasive-cardiology-faculty-opportunity-2/": {
+"on": "2026-12-21",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/ucsf-national-center-of-excellence-in-womens-health-director-and-nancy-milliken-md-endowed-chair/": {
@@ -1670,6 +1694,10 @@
 "https://universitypositions.eu/jobs/885177544-junior-startup-community-manager-lecturer-in-entrepreneurship": {
 "on": "2026-12-19",
 "why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/890723867-associate-professor-international-criminal-law-0-2-fte": {
+"on": "2026-12-21",
+"why": "part-time"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179547673": {
 "on": "2026-10-27",
@@ -6981,6 +7009,46 @@
 },
 "https://www.timeshighereducation.com/unijobs/listing/418810/university-lecturer-in-neurobiology": {
 "on": "2026-12-18",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418823/lecturer-in-education-teaching-and-leadership-": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418826/lecturer-in-agricultural-science-and-data-analytics": {
+"on": "2026-12-21",
+"why": "part-time"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418827/lecturer-in-accounting-taxation-": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418833/professor-dietetics-and-clinical-nutrition": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418834/professor-of-speech-and-language-therapy": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418841/instructor-at-the-department-of-public-health-of-the-faculty-of-medicine": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418848/lecturer-senior-lecturer-teaching-and-leadership-academic-": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418863/associate-professor-in-psychology-clinical-": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418866/chair-prof-prof-associate-professor-assistant-professor-research-assistant-professor-in-economics": {
+"on": "2026-12-21",
+"why": "no microbiome terms in the posting"
+},
+"https://www.timeshighereducation.com/unijobs/listing/418868/research-assistant-professor-in-the-school-of-biomedical-sciences": {
+"on": "2026-12-21",
 "why": "no microbiome terms in the posting"
 }
 }
