@@ -364,7 +364,7 @@
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158449": {
-"on": "2026-12-21",
+"on": "2026-12-22",
 "why": "removed by hand (data/removed_urls.txt)"
 },
 "https://jobrxiv.org/?post_type=job_listing&p=158496": {
@@ -483,6 +483,10 @@
 "on": "2026-11-25",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/assistant-professor-in-medical-engineering-mechanical-engineering-engineering-engineering-and-physical-sciences-102119-grade-8/": {
+"on": "2026-12-22",
+"why": "no microbiome terms in the posting"
+},
 "https://jobrxiv.org/job/assistant-professor-in-music-theory/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -543,6 +547,10 @@
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/assistant-professor-of-teaching-tenure-track/": {
+"on": "2026-12-22",
+"why": "no microbiome terms in the posting"
+},
 "https://jobrxiv.org/job/assistant-professor-research-search-up-to-2-positions-computer-science/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -557,6 +565,10 @@
 },
 "https://jobrxiv.org/job/assistant-professor-tenure-track-associate-professor-in-structural-reliability-risk-and-resilience/": {
 "on": "2026-11-05",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/assistant-professor-tenure-track-vchri-cordula-paetzold-chair-in-innovations-in-aging/": {
+"on": "2026-12-22",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/associate-lecturer-lecturer/": {
@@ -939,6 +951,10 @@
 "on": "2026-12-15",
 "why": "no microbiome terms in the posting"
 },
+"https://jobrxiv.org/job/professor-in-industrial-biotechnology/": {
+"on": "2026-12-22",
+"why": "no microbiome terms in the posting"
+},
 "https://jobrxiv.org/job/professor-in-process-intensification/": {
 "on": "2026-11-05",
 "why": "no microbiome terms in the posting"
@@ -997,6 +1013,18 @@
 },
 "https://jobrxiv.org/job/senior-lecturer-in-human-computer-interaction/": {
 "on": "2026-11-21",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/senior-lecturer-in-information-systems/": {
+"on": "2026-12-22",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/senior-lecturer-in-mathematics/": {
+"on": "2026-12-22",
+"why": "no microbiome terms in the posting"
+},
+"https://jobrxiv.org/job/senior-lecturer-in-media-and-communication-studies-specialty-in-digital-journalism/": {
+"on": "2026-12-22",
 "why": "no microbiome terms in the posting"
 },
 "https://jobrxiv.org/job/senior-lecturer-in-medical-bioinformatics-with-a-specialization-in-computational-biology/": {
@@ -1698,6 +1726,14 @@
 "https://universitypositions.eu/jobs/890723867-associate-professor-international-criminal-law-0-2-fte": {
 "on": "2026-12-21",
 "why": "part-time"
+},
+"https://universitypositions.eu/jobs/894784500-lecturer-high-tech-entrepreneurship": {
+"on": "2026-12-22",
+"why": "no microbiome terms in the posting"
+},
+"https://universitypositions.eu/jobs/894786151-assistant-professor-position-in-discrete-mathematics": {
+"on": "2026-12-22",
+"why": "no microbiome terms in the posting"
 },
 "https://www.higheredjobs.com/details.cfm?JobCode=179547673": {
 "on": "2026-10-27",
