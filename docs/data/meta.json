@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T19:39:02+00:00",
- "today": "2026-12-24",
+ "generated_at": "2026-12-25T19:27:00+00:00",
+ "today": "2026-12-25",
  "repo": "callaband/microbiome-faculty-jobs",
  "site_url": "https://callaband.github.io/microbiome-faculty-jobs/",
  "counts": {
   "open": 129,
-  "closed": 62,
+  "closed": 63,
   "new_this_run": 1
  },
  "domains": {
@@ -59,29 +59,29 @@
    "id": "sciencecareers",
    "name": "Science Careers (AAAS)",
    "ok": true,
-   "listed": 23,
+   "listed": 22,
    "new_matches": 0,
    "error": null,
-   "pages_opened": 5,
+   "pages_opened": 2,
    "note": null,
-   "checked_at": "2026-12-24T19:35:59+00:00",
-   "seconds": 18.6,
+   "checked_at": "2026-12-25T19:22:47+00:00",
+   "seconds": 14.1,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "chronicle",
    "name": "The Chronicle of Higher Education Jobs",
    "ok": true,
    "listed": 110,
-   "new_matches": 1,
+   "new_matches": 0,
    "error": null,
-   "pages_opened": 2,
+   "pages_opened": 4,
    "note": null,
-   "checked_at": "2026-12-24T19:36:18+00:00",
-   "seconds": 21.8,
+   "checked_at": "2026-12-25T19:23:01+00:00",
+   "seconds": 24.8,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "insidehighered",
@@ -90,26 +90,26 @@
    "listed": 98,
    "new_matches": 0,
    "error": null,
-   "pages_opened": 2,
+   "pages_opened": 1,
    "note": null,
-   "checked_at": "2026-12-24T19:36:40+00:00",
-   "seconds": 21.6,
+   "checked_at": "2026-12-25T19:23:25+00:00",
+   "seconds": 18.5,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "the_unijobs",
    "name": "Times Higher Education Unijobs",
    "ok": true,
-   "listed": 723,
+   "listed": 715,
    "new_matches": 0,
    "error": null,
    "pages_opened": 0,
    "note": null,
-   "checked_at": "2026-12-24T19:37:01+00:00",
-   "seconds": 84.8,
+   "checked_at": "2026-12-25T19:23:44+00:00",
+   "seconds": 84.6,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "jobs_ac_uk",
@@ -119,8 +119,8 @@
    "new_matches": 0,
    "error": "HTTP 404 for https://www.jobs.ac.uk/sitemap.xml",
    "pages_opened": 0,
-   "note": null,
-   "checked_at": "2026-12-24T19:38:26+00:00",
+   "note": "refused on 6 days in a row; next try Dec 31",
+   "checked_at": "2026-12-25T19:25:09+00:00",
    "seconds": 1.4,
    "fail_days": 6,
    "last_try": "2026-12-24"
@@ -132,12 +132,12 @@
    "listed": 38,
    "new_matches": 0,
    "error": null,
-   "pages_opened": 1,
+   "pages_opened": 0,
    "note": null,
-   "checked_at": "2026-12-24T19:38:28+00:00",
-   "seconds": 9.5,
+   "checked_at": "2026-12-25T19:25:09+00:00",
+   "seconds": 8.0,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "maxplanck",
@@ -148,38 +148,38 @@
    "error": null,
    "pages_opened": 0,
    "note": null,
-   "checked_at": "2026-12-24T19:38:37+00:00",
-   "seconds": 1.3,
+   "checked_at": "2026-12-25T19:25:17+00:00",
+   "seconds": 0.8,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "jrecin",
    "name": "JREC-IN Portal (Japan)",
    "ok": true,
-   "listed": 14,
+   "listed": 13,
    "new_matches": 0,
    "error": null,
-   "pages_opened": 2,
+   "pages_opened": 0,
    "note": null,
-   "checked_at": "2026-12-24T19:38:38+00:00",
-   "seconds": 11.0,
+   "checked_at": "2026-12-25T19:25:17+00:00",
+   "seconds": 8.5,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "jobrxiv",
    "name": "jobRxiv",
    "ok": true,
-   "listed": 107,
+   "listed": 108,
    "new_matches": 0,
    "error": null,
-   "pages_opened": 5,
+   "pages_opened": 0,
    "note": null,
-   "checked_at": "2026-12-24T19:38:50+00:00",
-   "seconds": 7.9,
+   "checked_at": "2026-12-25T19:25:26+00:00",
+   "seconds": 2.4,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "fems",
@@ -190,24 +190,24 @@
    "error": null,
    "pages_opened": 0,
    "note": null,
-   "checked_at": "2026-12-24T19:38:57+00:00",
-   "seconds": 1.3,
+   "checked_at": "2026-12-25T19:25:28+00:00",
+   "seconds": 1.0,
    "fail_days": 0,
-   "last_try": "2026-12-24"
+   "last_try": "2026-12-25"
   },
   {
    "id": "higheredjobs",
    "name": "HigherEdJobs",
-   "ok": false,
-   "listed": 0,
-   "new_matches": 0,
-   "error": "blocked by bot protection at www.higheredjobs.com",
-   "pages_opened": 0,
+   "ok": true,
+   "listed": 221,
+   "new_matches": 1,
+   "error": null,
+   "pages_opened": 1,
    "note": null,
-   "checked_at": "2026-12-24T19:38:59+00:00",
-   "seconds": 3.6,
-   "fail_days": 1,
-   "last_try": "2026-12-24"
+   "checked_at": "2026-12-25T19:25:29+00:00",
+   "seconds": 90.6,
+   "fail_days": 0,
+   "last_try": "2026-12-25"
   }
  ],
  "rejected_submissions": [],
@@ -236,7 +236,7 @@
   "bioinformatics": "Bioinformatics",
   "multi_omics": "Multi-omics"
  },
- "requests_made": 137,
+ "requests_made": 153,
  "geocode_lookups": 0,
  "translation": {
   "available": true,
